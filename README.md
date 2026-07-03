@@ -151,20 +151,20 @@ Studying AI-accelerated attacks on ML-KEM / ML-DSA lattice schemes.
 
 ### 📊 GitHub Stats
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=Dkash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=F97316&text_color=C9D1D9" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dkash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=C9D1D9" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=23520904&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=F97316&text_color=C9D1D9" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=23520904&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=C9D1D9" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dkash&theme=tokyonight&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=23520904&theme=tokyonight&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dkash&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=F97316&line=F97316&point=FFFFFF" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=23520904&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=F97316&line=F97316&point=FFFFFF" width="95%" />
 
 </div>
 
-> ⚠️ **Note:** the stats widgets above use `Dkash` as a placeholder GitHub username — swap it for your real username in the four image URLs (`?username=Dkash`) so the cards pull live data. The two stats cards now use `github-stats-extended.vercel.app` instead of the old `github-readme-stats.vercel.app`, which is frequently rate-limited/unstable — this fork is actively maintained and generally more reliable.
+> ✅ All stats/badge URLs now point to your real GitHub username `23520904`, using `github-stats-extended.vercel.app` (more reliable than the old, frequently rate-limited `github-readme-stats.vercel.app`).
 
 ---
 
