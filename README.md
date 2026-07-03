@@ -151,8 +151,8 @@ Studying AI-accelerated attacks on ML-KEM / ML-DSA lattice schemes.
 
 ### 📊 GitHub Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Dkash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=F97316&text_color=C9D1D9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dkash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=C9D1D9" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Dkash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=F97316&text_color=C9D1D9" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dkash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=C9D1D9" />
 
 <br/>
 
@@ -164,7 +164,7 @@ Studying AI-accelerated attacks on ML-KEM / ML-DSA lattice schemes.
 
 </div>
 
-> ⚠️ **Note:** the stats widgets above use `Dkash` as a placeholder GitHub username — swap it for your real username in the four image URLs (`?username=Dkash`) so the cards pull live data.
+> ⚠️ **Note:** the stats widgets above use `Dkash` as a placeholder GitHub username — swap it for your real username in the four image URLs (`?username=Dkash`) so the cards pull live data. The two stats cards now use `github-stats-extended.vercel.app` instead of the old `github-readme-stats.vercel.app`, which is frequently rate-limited/unstable — this fork is actively maintained and generally more reliable.
 
 ---
 
